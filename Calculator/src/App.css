@@ -1,0 +1,8 @@
+.calculator-container {
+    width: 300px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    margin-left: 38%;  
+    margin-top: 50px;  
+    background-color: rgb(74, 123, 166);
+}
